@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 254｜Eastern Geometry Archive: removes nearly everything from a photo and rebuilds the subject as one spiritual geometric symbol in Eastern minimalist futurism — translucent colour planes, rectangles, circles, irregular polygons and sliced modules layered by lightness and transparency rather than lighting, parts allowed to fade, go missing or float, a few fine structural, horizontal or ring lines, a cool restrained palette of ice blue, blue-grey, deep sea blue, misty teal and pale ink with one or two signature colours from the photo, a single anchor in an extreme empty field, and a short archive-style label in a narrow modern typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-254 or asks for Eastern minimalist, geometric deconstruction or digital-archive abstraction from a photo.",
+  "short_description": "东方几何档：把照片主体拆成半透明几何切片，悬在极端空旷的留白里",
+  "zh-CN": {
+    "name": "东方几何档",
+    "tagline": "把照片主体拆成半透明的几何切片，悬在一大片空白里。",
+    "look": "照片的大部分信息被删掉，主体由少量矩形、圆形、不规则多边形和切面重新拼成，几何面本身就是主体，不是线框描边；半透明色块互相叠压，靠明度和透明度做出空间感，不靠光影。局部可以消隐、缺失或漂浮，像被未来系统重新读取的一段残片，旁边只有极少的结构线、水平线或环形线。颜色以冰蓝、青灰、深海蓝、雾青、浅墨为主，再加一两种原照里最好认的颜色。主体只占一小块，四周是极端空旷的留白，配一行细窄的档案式短注。",
+    "traits": ["东方几何", "半透明色块", "模块切片", "极端留白", "数字档案", "冷静克制"],
+    "good": [
+      "结构和比例鲜明的对象：一座塔、一座桥、一尊石像、一座山",
+      "带历史或文化感的东方元素：屋檐、牌坊、瓷瓶、古树",
+      "想做成展览标签、研究档案感海报或冷静壁纸的照片"
+    ],
+    "poor": [
+      "想保留真实场景、颜色温暖热闹的照片",
+      "需要认出人脸或细节的人像和产品图",
+      "想要霓虹赛博朋克、科技 UI、复杂线框或旅游海报效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Eastern Geometry Archive",
+    "tagline": "Takes the subject of your photo apart into translucent geometric slices floating in a vast empty field.",
+    "look": "Most of the photo's information is removed, and the subject is reassembled from a few rectangles, circles, irregular polygons and cut faces; the geometric planes are the subject itself, not a wireframe outline. Translucent colour blocks overlap, creating depth through lightness and transparency instead of lighting. Parts may fade, go missing or float, like a fragment re-read by a future system, with only a few structural, horizontal or ring lines beside it. The palette centres on ice blue, blue-grey, deep sea blue, misty teal and pale ink, plus one or two of the most recognisable colours from the photo. The subject takes up only a small area in an extremely empty field, with one narrow, archive-style caption.",
+    "traits": ["Eastern geometry", "Translucent colour planes", "Modular slices", "Extreme white space", "Digital archive", "Cool restraint"],
+    "good": [
+      "Subjects with strong structure and proportion: a tower, a bridge, a stone statue, a mountain",
+      "Eastern elements with history or culture: eaves, a memorial archway, a porcelain vase, an ancient tree",
+      "Photos you want as an exhibition label, research-archive poster or calm wallpaper"
+    ],
+    "poor": [
+      "Photos where you want the real scene or a warm, lively colour mood kept",
+      "Portraits or product shots where faces or detail must be recognisable",
+      "Requests for neon cyberpunk, tech UI, dense wireframes or a tourist-poster look"
+    ]
+  },
+  "ja": {
+    "name": "東洋幾何アーカイブ",
+    "tagline": "写真の主役を半透明の幾何学の断片に分解し、広い空白の中に浮かべます。",
+    "look": "写真の情報の大半を消し、主役を少数の長方形、円、不規則な多角形、切断面で組み直します。幾何学の面そのものが主役で、線画の輪郭ではありません。半透明の色面が重なり合い、光と影ではなく明度と透明度で奥行きを生みます。一部は消えたり、欠けたり、浮かんだりしてもよく、未来のシステムが読み直した断片のように見え、そばにはわずかな構造線、水平線、環状の線があるだけです。色は氷のような青、青みのグレー、深海の青、霧のような青緑、淡い墨を中心に、写真でいちばん目立つ色を一、二色加えます。主役は小さな一角を占めるだけで、まわりは極端に空いた余白。細身の書体でアーカイブ風の短い注記を一行添えます。",
+    "traits": ["東洋の幾何", "半透明の色面", "モジュールの断片", "極端な余白", "デジタルアーカイブ", "冷静な抑制"],
+    "good": [
+      "構造と比率がはっきりしたもの：塔、橋、石像、山",
+      "歴史や文化を感じる東洋のモチーフ：軒、牌坊、磁器の花瓶、古木",
+      "展示ラベル、研究資料のようなポスター、落ち着いた壁紙にしたい写真"
+    ],
+    "poor": [
+      "実際の場面や、温かくにぎやかな色合いを残したい写真",
+      "顔や細部を見分ける必要がある人物写真や商品写真",
+      "ネオンのサイバーパンク、テック系 UI、込み入ったワイヤーフレーム、観光ポスターのような効果を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "동양 기하 기록",
+    "tagline": "사진 속 주인공을 반투명한 기하학 조각으로 해체해 넓은 빈 공간에 띄웁니다.",
+    "look": "사진의 정보 대부분을 지우고, 주인공을 몇 개의 사각형, 원, 불규칙한 다각형, 잘린 면으로 다시 짜 맞춥니다. 기하학 면 자체가 주인공이며 선으로 그린 윤곽이 아닙니다. 반투명한 색면이 서로 겹치며 빛과 그림자가 아니라 명도와 투명도로 공간감을 만듭니다. 일부는 사라지거나 빠지거나 떠 있어도 되어, 미래의 시스템이 다시 읽어 낸 조각처럼 보이고 옆에는 구조선, 수평선, 고리 모양 선이 아주 조금만 있습니다. 색은 얼음 같은 파랑, 청회색, 심해 같은 남색, 안개 낀 청록, 옅은 먹색을 중심으로 사진에서 가장 눈에 띄는 색을 한두 가지 더합니다. 주인공은 작은 부분만 차지하고 둘레는 극단적으로 비어 있으며, 가는 서체로 기록물 같은 짧은 설명을 한 줄 넣습니다.",
+    "traits": ["동양 기하", "반투명 색면", "모듈 조각", "극단적 여백", "디지털 기록", "차분한 절제"],
+    "good": [
+      "구조와 비례가 뚜렷한 대상: 탑, 다리, 석상, 산",
+      "역사나 문화가 느껴지는 동양적 요소: 처마, 패방, 도자기 병, 고목",
+      "전시 라벨, 연구 기록 같은 포스터, 차분한 배경화면으로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "실제 장면이나 따뜻하고 북적이는 색감을 살리고 싶은 사진",
+      "얼굴이나 세부를 알아봐야 하는 인물 사진과 제품 사진",
+      "네온 사이버펑크, 테크 UI, 복잡한 와이어프레임, 관광 포스터 같은 효과를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "الأرشيف الهندسي الشرقي",
+    "tagline": "يفكّك عنصر صورتك إلى شرائح هندسية شفافة تطفو في فراغ شاسع.",
+    "look": "يُحذف معظم ما في الصورة، ويُعاد تجميع العنصر من عدد قليل من المستطيلات والدوائر والمضلّعات غير المنتظمة والأسطح المقطوعة؛ فالمسطّحات الهندسية هي العنصر نفسه لا مجرد خطوط محيطة. تتراكب كتل لونية شفافة فتصنع العمق بالدرجة والشفافية لا بالإضاءة. قد تتلاشى أجزاء أو تغيب أو تطفو، كأنها شظية أعاد نظام مستقبلي قراءتها، ولا يجاورها إلا عدد قليل من الخطوط البنيوية أو الأفقية أو الحلقية. تتمحور الألوان حول الأزرق الجليدي والرمادي المزرق وأزرق أعماق البحر والأزرق المخضر الضبابي والحبر الباهت، مع لون أو لونين من أوضح ألوان الصورة. لا يشغل العنصر إلا مساحة صغيرة في فراغ خالٍ إلى أقصى حد، ومعه سطر واحد بخط ضيق كتسمية أرشيفية.",
+    "traits": ["هندسة شرقية", "مسطّحات لونية شفافة", "شرائح مقسّمة", "فراغ أبيض شديد", "أرشيف رقمي", "اتزان بارد"],
+    "good": [
+      "عناصر قوية البنية والنِّسب: برج، جسر، تمثال حجري، جبل",
+      "عناصر شرقية تحمل تاريخاً أو ثقافة: أطراف السقوف، بوابة تذكارية، مزهرية خزفية، شجرة معمّرة",
+      "صور تريدها بطاقة معرض أو ملصقاً بطابع أرشيف بحثي أو خلفية شاشة هادئة"
+    ],
+    "poor": [
+      "صور تريد الاحتفاظ بمشهدها الحقيقي أو بألوانها الدافئة الحيوية",
+      "صور شخصية أو صور منتجات يجب أن تبقى فيها الوجوه أو التفاصيل واضحة",
+      "طلب سايبربانك نيوني أو واجهة تقنية أو شبكات خطية كثيفة أو مظهر ملصق سياحي"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-254
-description: "Create XXD Panel 254 raster artwork: a faithful photograph paired with an eastern minimalist geometric archive of translucent planes, modules and extreme empty space. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-254 or asks for this 东方几何档 style."
+description: "XXD Panel 254｜Eastern Geometry Archive: removes nearly everything from a photo and rebuilds the subject as one spiritual geometric symbol in Eastern minimalist futurism — translucent colour planes, rectangles, circles, irregular polygons and sliced modules layered by lightness and transparency rather than lighting, parts allowed to fade, go missing or float, a few fine structural, horizontal or ring lines, a cool restrained palette of ice blue, blue-grey, deep sea blue, misty teal and pale ink with one or two signature colours from the photo, a single anchor in an extreme empty field, and a short archive-style label in a narrow modern typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-254 or asks for Eastern minimalist, geometric deconstruction or digital-archive abstraction from a photo."
 ---
 
 # XXD Panel 254
