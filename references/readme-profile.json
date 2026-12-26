@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 254｜Eastern Geometry Archive: removes nearly everything from a photo and rebuilds the subject as one spiritual geometric symbol in Eastern minimalist futurism — translucent colour planes, rectangles, circles, irregular polygons and sliced modules layered by lightness and transparency rather than lighting, parts allowed to fade, go missing or float, a few fine structural, horizontal or ring lines, a cool restrained palette of ice blue, blue-grey, deep sea blue, misty teal and pale ink with one or two signature colours from the photo, a single anchor in an extreme empty field, and a short archive-style label in a narrow modern typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-254 or asks for Eastern minimalist, geometric deconstruction or digital-archive abstraction from a photo.",
-  "short_description": "东方几何档：把照片主体拆成半透明几何切片，悬在极端空旷的留白里",
+  "short_description": "青灰方片·几何解构·建筑分析图：把照片主体拆成半透明几何切片，悬在极端空旷的留白里",
   "zh-CN": {
-    "name": "东方几何档",
+    "name": "青灰方片·几何解构·建筑分析图",
+    "old_name": "东方几何档",
+    "open": "石头、空碗和竹林到了下半张，都叠上半透明几何色块和细线。照片成了拆解图纸。",
+    "points": [
+      {
+        "title": "满地沙粒省成了弧环",
+        "text": "枯山水那张，满地细碎的白沙，在下半张换成了几道平滑的浅灰弧环。碎点省掉以后，旁边那块用多边形拼出来的石头，每道切面都看得清楚。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "人影撑出一条路",
+        "text": "竹林那张，竹子换成了一条条深浅不同的绿色长条，地上垫着几道淡淡的横条。前头的人最大，后面的人影一个比一个小，平平的白底就有了一条往深处去的路。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "不画光影，平面色块怎么分出前后？把深浅色块做成半透明错开叠放，交界处就有了远近。提示词里点明半透明叠层，加细线、别画线框。",
+    "trick_prompt": "浅白底几何解构风格，主体拆成青灰、雾青和浅墨色半透明方片，错位叠加出前后层次，加极细结构线与少量小字，大面积留白。",
+    "when": "照片里有几何骨架或者重复线条的时候用：一道月洞门、几格木窗、一只素碗，或者一排竹子。",
     "tagline": "把照片主体拆成半透明的几何切片，悬在一大片空白里。",
     "look": "照片的大部分信息被删掉，主体由少量矩形、圆形、不规则多边形和切面重新拼成，几何面本身就是主体，不是线框描边；半透明色块互相叠压，靠明度和透明度做出空间感，不靠光影。局部可以消隐、缺失或漂浮，像被未来系统重新读取的一段残片，旁边只有极少的结构线、水平线或环形线。颜色以冰蓝、青灰、深海蓝、雾青、浅墨为主，再加一两种原照里最好认的颜色。主体只占一小块，四周是极端空旷的留白，配一行细窄的档案式短注。",
     "traits": ["东方几何", "半透明色块", "模块切片", "极端留白", "数字档案", "冷静克制"],
