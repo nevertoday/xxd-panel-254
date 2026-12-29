@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 254｜Eastern Geometry Archive
+# XXD Panel 254｜Blue-Grey Tiles · Geometric Deconstruction · Building Study
 
 **Takes the subject of your photo apart into translucent geometric slices floating in a vast empty field.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Stone, an empty bowl and a bamboo grove all become layered with translucent geometric shapes and fine lines in the lower half. The photos turn into breakdown diagrams.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="Sand pared down to arcs"><br><strong>Sand pared down to arcs</strong><br>In the dry garden image, the fine white sand covering the ground becomes a few smooth, pale-grey arcs in the lower half. With the grains pared away, every facet of the stone beside them, assembled from polygons, is easy to see.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Figures make a path"><br><strong>Figures make a path</strong><br>In the bamboo grove image, the bamboo becomes strips of green in different shades, with a few faint horizontal bars on the ground. The person at the front is largest, and the figures behind grow smaller one by one. On the flat white ground, they form a path leading into the distance.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Without shadows, how can flat colour shapes show what is near and far? Offset and layer translucent shapes in light and dark shades; their edges create a sense of depth. Specify translucent layering in the prompt, add fine lines, and avoid wireframe outlines.
+
+Copy this line:
+
+> Geometric deconstruction on a light background, the subject broken into translucent blue-grey, misty teal and light ink-coloured tiles, offset and layered to create depth, with very fine structural lines, a few small labels and generous negative space.
+
+**When to use it:** Use this when a photo has a geometric framework or repeating lines: a moon gate, a few wooden window panes, a plain bowl or a row of bamboo.
+
+**Formerly:** Eastern Geometry Archive<br>**Keywords:** Eastern geometry · Translucent colour planes · Modular slices · Extreme white space · Digital archive · Cool restraint
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 254 prompt.
 
-- **What it looks like:** Most of the photo's information is removed, and the subject is reassembled from a few rectangles, circles, irregular polygons and cut faces; the geometric planes are the subject itself, not a wireframe outline. Translucent colour blocks overlap, creating depth through lightness and transparency instead of lighting. Parts may fade, go missing or float, like a fragment re-read by a future system, with only a few structural, horizontal or ring lines beside it. The palette centres on ice blue, blue-grey, deep sea blue, misty teal and pale ink, plus one or two of the most recognisable colours from the photo. The subject takes up only a small area in an extremely empty field, with one narrow, archive-style caption.
-- **Keywords:** Eastern geometry · Translucent colour planes · Modular slices · Extreme white space · Digital archive · Cool restraint
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 254｜Eastern Geometry Archive: removes nearly everything from a photo and rebuilds the subject as one spiritual geometric symbol in Eastern minimalist futurism — translucent colour planes, rectangles, circles, irregular polygons and sliced modules layered by lightness and transparency rather than lighting, parts allowed to fade, go missing or float, a few fine structural, horizontal or ring lines, a cool restrained palette of ice blue, blue-grey, deep sea blue, misty teal and pale ink with one or two signature colours from the photo, a single anchor in an extreme empty field, and a short archive-style label in a narrow modern typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-254 or asks for Eastern minimalist, geometric deconstruction or digital-archive abstraction from a photo.",
+  "skill_description": "XXD Panel 254｜Blue-Grey Tiles · Geometric Deconstruction · Building Study: removes nearly everything from a photo and rebuilds the subject as one spiritual geometric symbol in Eastern minimalist futurism — translucent colour planes, rectangles, circles, irregular polygons and sliced modules layered by lightness and transparency rather than lighting, parts allowed to fade, go missing or float, a few fine structural, horizontal or ring lines, a cool restrained palette of ice blue, blue-grey, deep sea blue, misty teal and pale ink with one or two signature colours from the photo, a single anchor in an extreme empty field, and a short archive-style label in a narrow modern typeface. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-254 or asks for Eastern minimalist, geometric deconstruction or digital-archive abstraction from a photo.",
   "short_description": "青灰方片·几何解构·建筑分析图：把照片主体拆成半透明几何切片，悬在极端空旷的留白里",
   "zh-CN": {
     "name": "青灰方片·几何解构·建筑分析图",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Eastern Geometry Archive",
+    "name": "Blue-Grey Tiles · Geometric Deconstruction · Building Study",
+    "old_name": "Eastern Geometry Archive",
+    "open": "Stone, an empty bowl and a bamboo grove all become layered with translucent geometric shapes and fine lines in the lower half. The photos turn into breakdown diagrams.",
+    "points": [
+      {
+        "title": "Sand pared down to arcs",
+        "text": "In the dry garden image, the fine white sand covering the ground becomes a few smooth, pale-grey arcs in the lower half. With the grains pared away, every facet of the stone beside them, assembled from polygons, is easy to see.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "Figures make a path",
+        "text": "In the bamboo grove image, the bamboo becomes strips of green in different shades, with a few faint horizontal bars on the ground. The person at the front is largest, and the figures behind grow smaller one by one. On the flat white ground, they form a path leading into the distance.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Without shadows, how can flat colour shapes show what is near and far? Offset and layer translucent shapes in light and dark shades; their edges create a sense of depth. Specify translucent layering in the prompt, add fine lines, and avoid wireframe outlines.",
+    "trick_prompt": "Geometric deconstruction on a light background, the subject broken into translucent blue-grey, misty teal and light ink-coloured tiles, offset and layered to create depth, with very fine structural lines, a few small labels and generous negative space.",
+    "when": "Use this when a photo has a geometric framework or repeating lines: a moon gate, a few wooden window panes, a plain bowl or a row of bamboo.",
     "tagline": "Takes the subject of your photo apart into translucent geometric slices floating in a vast empty field.",
     "look": "Most of the photo's information is removed, and the subject is reassembled from a few rectangles, circles, irregular polygons and cut faces; the geometric planes are the subject itself, not a wireframe outline. Translucent colour blocks overlap, creating depth through lightness and transparency instead of lighting. Parts may fade, go missing or float, like a fragment re-read by a future system, with only a few structural, horizontal or ring lines beside it. The palette centres on ice blue, blue-grey, deep sea blue, misty teal and pale ink, plus one or two of the most recognisable colours from the photo. The subject takes up only a small area in an extremely empty field, with one narrow, archive-style caption.",
     "traits": ["Eastern geometry", "Translucent colour planes", "Modular slices", "Extreme white space", "Digital archive", "Cool restraint"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "東洋幾何アーカイブ",
-    "tagline": "写真の主役を半透明の幾何学の断片に分解し、広い空白の中に浮かべます。",
+    "name": "青灰の方形片・幾何学的な分解・建築分析図",
+    "old_name": "東洋幾何アーカイブ",
+    "open": "石、空の碗、竹林は、下半分で半透明の幾何学的な色面と細い線が重なります。写真が分解図に変わります。",
+    "points": [
+      {
+        "title": "白砂を弧の帯に",
+        "text": "枯山水の絵では、地面いっぱいの細かな白砂が、下半分でなめらかな淡い灰色の弧に置き換わっています。粒を省いたぶん、そばの多角形を組み合わせた石の面が、ひとつずつよく見えます。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "人影が道をつくる",
+        "text": "竹林の絵では、竹が濃淡の違う緑の長い帯に置き換わり、地面には淡い横帯がいくつか敷かれています。いちばん前の人が最も大きく、後ろの人影はひとりずつ小さくなり、平らな白い背景に奥へ続く道が生まれています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "光や影を描かずに、平らな色面でどう前後を表すのでしょう。濃淡の色面を半透明にして、少しずらして重ねると、境目に奥行きが生まれます。プロンプトには半透明の色面を重ねることをはっきり書き、細い線を加えて、線の枠は描かないようにします。",
+    "trick_prompt": "淡い白の背景、幾何学的な分解のスタイル。主役を青みがかった灰色、霧がかった青緑、薄い墨色の半透明の四角形の色面に分け、ずらして重ねて前後の層をつくる。ごく細い構造線と少量の小さな文字を加え、広く余白を残す。",
+    "when": "写真に幾何学的な骨組みや繰り返す線があるときに使います。月洞門、格子窓、飾りのない碗、竹の列などです。",
+    "tagline": "写真の主役を半透明の幾何学的な断片に分け、広大な余白に浮かべます。",
     "look": "写真の情報の大半を消し、主役を少数の長方形、円、不規則な多角形、切断面で組み直します。幾何学の面そのものが主役で、線画の輪郭ではありません。半透明の色面が重なり合い、光と影ではなく明度と透明度で奥行きを生みます。一部は消えたり、欠けたり、浮かんだりしてもよく、未来のシステムが読み直した断片のように見え、そばにはわずかな構造線、水平線、環状の線があるだけです。色は氷のような青、青みのグレー、深海の青、霧のような青緑、淡い墨を中心に、写真でいちばん目立つ色を一、二色加えます。主役は小さな一角を占めるだけで、まわりは極端に空いた余白。細身の書体でアーカイブ風の短い注記を一行添えます。",
-    "traits": ["東洋の幾何", "半透明の色面", "モジュールの断片", "極端な余白", "デジタルアーカイブ", "冷静な抑制"],
+    "traits": ["東洋風の幾何学", "半透明の色の面", "モジュールのような断片", "極端な余白", "デジタルアーカイブ", "冷静で抑えた表現"],
     "good": [
       "構造と比率がはっきりしたもの：塔、橋、石像、山",
       "歴史や文化を感じる東洋のモチーフ：軒、牌坊、磁器の花瓶、古木",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "동양 기하 기록",
-    "tagline": "사진 속 주인공을 반투명한 기하학 조각으로 해체해 넓은 빈 공간에 띄웁니다.",
+    "name": "청회색 사각형 · 기하학적 해체 · 건축 분석도",
+    "old_name": "동양 기하 기록",
+    "open": "돌과 빈 그릇, 대나무숲은 아래쪽에서 반투명한 기하학 색면과 가는 선이 더해져요. 사진이 분석 도면으로 바뀌어요.",
+    "points": [
+      {
+        "title": "모래가 호 모양 띠로 줄었어요",
+        "text": "가레산스이 정원 그림에서는 온 바닥을 덮은 잘게 부서진 흰 모래가 아래쪽에서 매끈한 연회색 호 모양 띠 몇 줄로 바뀌어요. 잔점을 덜어내니 옆의 다각형 조각으로 이뤄진 돌에서 각 면이 또렷하게 보여요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "사람들의 모습이 길을 내요",
+        "text": "대나무숲 그림에서는 대나무가 짙고 옅은 초록색의 긴 세로 띠들로 바뀌고, 바닥에는 희미한 가로 띠 몇 줄이 깔려 있어요. 앞쪽 사람이 가장 크고 뒤쪽 사람들은 하나씩 더 작아져서, 평평한 흰 바탕에 깊숙이 이어지는 길이 생겨요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "빛과 그림자를 그리지 않고 평면 색면으로 앞뒤를 어떻게 나눌까요? 짙고 옅은 색면을 반투명하게 만들어 서로 어긋나게 겹치면 경계에서 거리감이 생겨요. 프롬프트에 반투명 겹침을 넣고, 가는 선을 더하되 선으로 테두리를 만들지 말라고 적어요.",
+    "trick_prompt": "밝은 흰 바탕의 기하학적 해체 스타일, 주인공을 청회색·회청색·옅은 먹색의 반투명한 사각형으로 분해하고, 어긋나게 겹쳐 앞뒤 층위를 표현, 아주 가는 구조선과 작은 글씨 몇 개 추가, 넓은 여백.",
+    "when": "사진에 기하학적 뼈대나 반복되는 선이 있을 때 써요. 월동문 하나, 나무 창살 몇 칸, 수수한 그릇 하나, 또는 대나무 한 줄이 있는 경우예요.",
+    "tagline": "사진 속 피사체를 반투명한 기하학적 조각으로 나눠 넓은 여백에 띄워요.",
     "look": "사진의 정보 대부분을 지우고, 주인공을 몇 개의 사각형, 원, 불규칙한 다각형, 잘린 면으로 다시 짜 맞춥니다. 기하학 면 자체가 주인공이며 선으로 그린 윤곽이 아닙니다. 반투명한 색면이 서로 겹치며 빛과 그림자가 아니라 명도와 투명도로 공간감을 만듭니다. 일부는 사라지거나 빠지거나 떠 있어도 되어, 미래의 시스템이 다시 읽어 낸 조각처럼 보이고 옆에는 구조선, 수평선, 고리 모양 선이 아주 조금만 있습니다. 색은 얼음 같은 파랑, 청회색, 심해 같은 남색, 안개 낀 청록, 옅은 먹색을 중심으로 사진에서 가장 눈에 띄는 색을 한두 가지 더합니다. 주인공은 작은 부분만 차지하고 둘레는 극단적으로 비어 있으며, 가는 서체로 기록물 같은 짧은 설명을 한 줄 넣습니다.",
-    "traits": ["동양 기하", "반투명 색면", "모듈 조각", "극단적 여백", "디지털 기록", "차분한 절제"],
+    "traits": ["동양 기하학", "반투명 색면", "모듈형 조각", "극단적인 여백", "디지털 아카이브", "차분한 절제"],
     "good": [
       "구조와 비례가 뚜렷한 대상: 탑, 다리, 석상, 산",
       "역사나 문화가 느껴지는 동양적 요소: 처마, 패방, 도자기 병, 고목",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الأرشيف الهندسي الشرقي",
-    "tagline": "يفكّك عنصر صورتك إلى شرائح هندسية شفافة تطفو في فراغ شاسع.",
+    "name": "مربعات رمادية مزرقة · تفكيك هندسي · رسم معماري تحليلي",
+    "old_name": "الأرشيف الهندسي الشرقي",
+    "open": "في النصف السفلي، تتراكب أشكال هندسية شبه شفافة وخطوط رفيعة فوق الحجر والوعاء الفارغ وغابة الخيزران. وتتحول الصورة إلى مخطط تفكيكي.",
+    "points": [
+      {
+        "title": "اختُزلت حبيبات الرمل إلى أقواس متتابعة",
+        "text": "في صورة الحديقة اليابانية الجافة، يتحول الرمل الأبيض الناعم المنتشر على الأرض إلى بضعة أقواس رمادية فاتحة وملساء في النصف السفلي. وبعد اختزال الحبيبات، يظهر بوضوح كل وجه من أوجه الحجر المجاور، المركّب من مضلعات.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "الأشخاص يرسمون طريقاً",
+        "text": "في صورة غابة الخيزران، تتحول سيقان الخيزران إلى شرائط خضراء متفاوتة الدرجات، وتظهر على الأرض بضعة أشرطة أفقية باهتة. الشخص في المقدمة هو الأكبر، ويبدو الأشخاص في الخلف أصغر فأصغر، فينشأ على الخلفية البيضاء المسطحة طريق يمتد إلى العمق.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "كيف تظهر المسافة من دون رسم الضوء والظل؟ اجعل الأشكال الفاتحة والداكنة شبه شفافة ومتداخلة مع إزاحة؛ فتُظهر مناطق التقاء الألوان ما هو أقرب وما هو أبعد. اذكر في الموجّه طبقات شبه شفافة متراكبة، وأضف خطوطاً رفيعة من دون رسم إطارات.",
+    "trick_prompt": "أسلوب تفكيك هندسي على خلفية بيضاء فاتحة، يُقسّم العنصر الرئيسي إلى رقائق مربعة شبه شفافة بالرمادي المزرق والأخضر الضبابي والحبري الفاتح، تتراكب مع إزاحة لتُظهر طبقات العمق، مع خطوط بنيوية دقيقة جداً وقليل من الكلمات الصغيرة ومساحات بيضاء واسعة.",
+    "when": "يُستخدم هذا الأسلوب عندما تظهر في الصورة بنية هندسية أو خطوط متكررة: بوابة دائرية، أو بضعة أقسام من نافذة خشبية، أو وعاء بسيط، أو صف من أعواد الخيزران.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شرائح هندسية شبه شفافة معلّقة وسط مساحة بيضاء واسعة.",
     "look": "يُحذف معظم ما في الصورة، ويُعاد تجميع العنصر من عدد قليل من المستطيلات والدوائر والمضلّعات غير المنتظمة والأسطح المقطوعة؛ فالمسطّحات الهندسية هي العنصر نفسه لا مجرد خطوط محيطة. تتراكب كتل لونية شفافة فتصنع العمق بالدرجة والشفافية لا بالإضاءة. قد تتلاشى أجزاء أو تغيب أو تطفو، كأنها شظية أعاد نظام مستقبلي قراءتها، ولا يجاورها إلا عدد قليل من الخطوط البنيوية أو الأفقية أو الحلقية. تتمحور الألوان حول الأزرق الجليدي والرمادي المزرق وأزرق أعماق البحر والأزرق المخضر الضبابي والحبر الباهت، مع لون أو لونين من أوضح ألوان الصورة. لا يشغل العنصر إلا مساحة صغيرة في فراغ خالٍ إلى أقصى حد، ومعه سطر واحد بخط ضيق كتسمية أرشيفية.",
-    "traits": ["هندسة شرقية", "مسطّحات لونية شفافة", "شرائح مقسّمة", "فراغ أبيض شديد", "أرشيف رقمي", "اتزان بارد"],
+    "traits": ["هندسة شرقية", "مساحات لونية شبه شفافة", "شرائح هندسية مقسّمة إلى وحدات", "مساحة بيضاء شاسعة", "أرشيف رقمي", "هدوء متحفّظ"],
     "good": [
       "عناصر قوية البنية والنِّسب: برج، جسر، تمثال حجري، جبل",
       "عناصر شرقية تحمل تاريخاً أو ثقافة: أطراف السقوف، بوابة تذكارية، مزهرية خزفية، شجرة معمّرة",
